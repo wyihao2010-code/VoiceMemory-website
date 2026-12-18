@@ -78,27 +78,27 @@ VoiceMemory 希望改变这种体验。我们相信，录音的价值不只是�
 
 **记录声音，留住价值。**
 
-## 最新公测版：Mac 2.0（Build 192）
+## 最新公测版：Mac 2.0（Build 204）
 
-**2026 年 12 月 4 日开放 Mac 2.0（Build 192）Beta 测试安装包**。相比上一公开版本 Build 172，本次更新：
+**2026 年 12 月 18 日开放 Mac 2.0（Build 204）Beta 测试安装包**。相比上一公开版本 Build 192，本次更新：
 
-- 改进麦克风录音启动、故障诊断及恢复提示，优化录音音量显示。
-- 按最近使用情况排列人物选择，改善转写文字布局与复制体验。
-- 支持发现和选择 AI 模型，修复未修改摘要时的模型来源记录。
+- 全面升级声纹识别与四阶段聚类规则，自动隔离单句多人混音，支持详情页单句抽样确认直通声纹学习与局部人物对校准。
+- 支持按需选择本地转写模型与自动/稍后转写开关，规范转写数字表达，并引入并行解码与 ONNX 会话池复用加速转写和声纹分析。
+- 改进智能章节音频估算跳转，新增已归档原录音与旧声纹可选自动清理、废纸篓录音自动重挂接及侧边栏懒加载性能优化。
 
-本安装包采用本地签名，**尚未经过 Apple 公证**，首次打开可能需要在 macOS 隐私与安全性中手动允许。iCloud / CloudKit 在其他 Mac 上不保证可用。真实录音与播放、第三方 AI 和跨设备同步仍需进一步验证。旧版 Build 172 保留在历史 Releases；降级前请先备份数据，并确认兼容性。
+本安装包采用本地签名，**尚未经过 Apple 公证**，首次打开可能需要在 macOS 隐私与安全性中手动允许。iCloud / CloudKit 在其他 Mac 上不保证可用。真实录音与播放、多人短句主观识别体验、第三方 AI 和跨设备同步仍需进一步验证。旧版 Build 192 保留在历史 Releases；降级前请先备份数据，并确认兼容性。
 
 ## 下载与版本
 
 - **产品名称**：VoiceMemory
 - **支持平台**：Mac（macOS 14+，Apple Silicon）与 iPhone（iOS 17+）
 - **当前状态**：Mac 测试包开放下载；iPhone 下载入口暂不开放
-- **当前公开版本**：Mac 2.0（Build 192）Beta 测试版，安装限制和校验值见版本说明
+- **当前公开版本**：Mac 2.0（Build 204）Beta 测试版，安装限制和校验值见版本说明
 - **权益说明**：免费版与 Pro 版仅展示已正式开放的权益；在线购买渠道尚未开通，当前以兑换码方式发放权益
 
 ## 获取开发进展
 
-测试版下载：[Mac 2.0（Build 192）DMG](https://github.com/wyihao2010-code/VoiceMemory-website/releases/download/v2.0-beta.4/VoiceMemory-2.0-Build192.dmg)。安装限制与 SHA-256 校验值见[2.0 版本说明](https://github.com/wyihao2010-code/VoiceMemory-website/releases/tag/v2.0-beta.4)。历史 [Build 172 版本](https://github.com/wyihao2010-code/VoiceMemory-website/releases/tag/v2.0-beta.2) 仍可下载；iPhone 下载入口暂不开放。
+测试版下载：[Mac 2.0（Build 204）DMG](https://github.com/wyihao2010-code/VoiceMemory-website/releases/download/v2.0-beta.5/VoiceMemory-2.0-Build204.dmg)。安装限制与 SHA-256 校验值见[2.0 版本说明](https://github.com/wyihao2010-code/VoiceMemory-website/releases/tag/v2.0-beta.5)。历史 [Build 192 版本](https://github.com/wyihao2010-code/VoiceMemory-website/releases/tag/v2.0-beta.4) 仍可下载；iPhone 下载入口暂不开放。
 
 ## 网站维护
 
